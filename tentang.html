@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kita - Kenangan Kita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Kenangan Kita</a>
+        
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="tentang.html" class="active">Tentang Kita</a></li>
+            <li><a href="credit.html">Credit</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h2>Tentang Kita Berdua</h2>
+        <div class="about-content">
+            <div class="text-section">
+                <h3>Awal Mula Cerita</h3>
+                <p>Tuliskan di sini bagaimana kalian pertama kali bertemu atau awal mula hubungan kalian. Ceritakan momen-momen lucu atau berkesan yang menjadi fondasi cerita cinta kalian. (Contoh: Kita bertemu di sebuah kafe lucu, dan sejak saat itu, segalanya terasa berbeda.)</p>
+                <h3>Apa yang Membuat Kita Spesial</h3>
+                <p>Jelaskan hal-hal unik tentang hubungan kalian. Mungkin hobi yang sama, mimpi yang ingin dicapai bersama, atau kebiasaan-kebiasaan kecil yang hanya kalian berdua yang mengerti. (Contoh: Kita berdua sama-sama menyukai kopi dan film dokumenter sejarah.)</p>
+            </div>
+            <div class="image-section">
+                <img src="https://via.placeholder.com/400x500/a77c7c/ffffff?text=Foto+Favorit+Kita" alt="Foto kami berdua">
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Kenangan Kita. Dibuat dengan ❤️.</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-active');
+            menuToggle.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit - Kenangan Kita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Kenangan Kita</a>
+        
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="tentang.html">Tentang Kita</a></li>
+            <li><a href="credit.html" class="active">Credit</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h2>Credit & Terima Kasih</h2>
+        <p>Website ini dibuat untuk terus mengenang saat saat kita bersama.</p>
+        <br>
+        <h3>Desain & Kode</h3>
+        <p>Dibuat dengan penuh cinta oleh **Marvinando** untuk **Izaa**.</p>
+        
+        <h3>Inspirasi</h3>
+        <p>Terinspirasi oleh setiap tawa, setiap petualangan, dan setiap momen yang kita habiskan bersama. Terima kasih telah menjadi bagian terindah dalam hidupku.</p>
+        
+        <h3>Teknologi</h3>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Google Fonts: Montserrat & Cormorant Garamond (Tema Baru)</li>
+            <li>Bantuan dari tim developer website.</li>
+        </ul>
+        <br>
+        <h3>Tools</h3>
+        <ul>
+            <li>Visual studio code</li>
+        </ul>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Kenangan Kita. Dibuat dengan ❤️.</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-active');
+            menuToggle.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

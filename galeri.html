@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - Kenangan Kita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Kenangan Kita</a>
+        
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="galeri.html" class="active">Galeri</a></li>
+            <li><a href="tentang.html">Tentang Kita</a></li>
+            <li><a href="credit.html">Credit</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h2>Album Kenangan</h2>
+        <p>Setiap gambar menyimpan cerita. Mari kita lihat kembali perjalanan indah yang telah kita lalui bersama.</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="gambar1.jpg" alt="Foto Kenangan 1">
+                <div class="caption">
+                    <h3>Kencan Pertama Kita</h3>
+                    <p>15 Januari 2023</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="gambar2.jpg" alt="Liburan ke Pantai">
+                <div class="caption">
+                    <h3>Liburan ke Pantai</h3>
+                    <p>20 Juni 2023</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="gambar3.jpg" alt="Ulang Tahunmu">
+                <div class="caption">
+                    <h3>Ulang Tahunmu</h3>
+                    <p>05 September 2023</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="gambar4.jpg" alt="Nonton Konser Bareng">
+                <div class="caption">
+                    <h3>Nonton Konser Bareng</h3>
+                    <p>12 November 2023</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="gambar5.jpg" alt="Foto Kenangan 5">
+                <div class="caption">
+                    <h3>Makan Malam Romantis</h3>
+                    <p>01 Desember 2023</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="gambar6.jpg" alt="Foto Kenangan 6">
+                <div class="caption">
+                    <h3>Perjalanan ke Bogor</h3>
+                    <p>25 Desember 2023</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="gambar7.jpg" alt="Foto Kenangan 7">
+                <div class="caption">
+                    <h3>Tahun Baru Bersama</h3>
+                    <p>01 Januari 2024</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Kenangan Kita. Dibuat dengan ❤️.</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-active');
+            menuToggle.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

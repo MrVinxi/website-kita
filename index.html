@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Kenangan Kita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Kenangan Kita</a>
+        
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="tentang.html">Tentang Kita</a></li>
+            <li><a href="credit.html">Credit</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Cerita Kita Dimulai</h1>
+            <p>Selamat datang di ruang digital kecil kita, tempat di mana setiap momen berharga tersimpan dengan indah. Ini adalah album dari tawa, perjalanan, dan semua hal kecil yang membuat cerita kita istimewa.</p>
+            <a href="galeri.html" class="btn" style="width: 250px; margin-left: auto; margin-right: auto; text-decoration: none;">Lihat Galeri Kenangan</a>
+            <img src="gambar6.jpg" alt="Foto kenangan utama" class="hero-image">
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Kenangan Kita. Dibuat dengan ❤️.</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-active');
+            menuToggle.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

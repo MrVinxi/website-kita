@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Kenangan Kita</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function validateLogin(event) {
+            event.preventDefault(); // Mencegah form submit secara default
+            
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            // Kredensial yang diminta: user marvinizaa, password 030924
+            const correctUsername = 'marvinizaa';
+            const correctPassword = '030924';
+
+            if (username === correctUsername && password === correctPassword) {
+                // Jika sukses, arahkan ke halaman utama
+                window.location.href = 'index.html';
+            } else {
+                // Jika gagal, tampilkan pesan error
+                alert('Nama Panggilan atau Kata Sandi Spesial salah. Silakan coba lagi.');
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+            <h1>Kenangan Kita</h1>
+            <p style="margin-top: -1rem; margin-bottom: 2rem; color: var(--accent-color); font-weight: 600;">Silakan masuk untuk melihat cerita kita.</p>
+            <form onsubmit="validateLogin(event)">
+                <div class="input-group">
+                    <label for="username">Nama Panggilan</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Kata Sandi Spesial</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="btn">Masuk</button>
+            </form>
+            <a href="lupa-password.html" class="forgot-password">Lupa Kata Sandi?</a>
+        </div>
+    </div>
+
+</body>
+</html>

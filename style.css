@@ -1,0 +1,395 @@
+/* style.css (FINAL - Responsif & Hamburger Menu) */
+
+/* Import Font dari Google Fonts: Lebih bersih dan elegan */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Cormorant+Garamond:wght@400;700&display=swap');
+
+/* Variabel Warna Baru */
+:root {
+    --primary-color: #5d5d5d;    /* Abu-abu gelap elegan */
+    --accent-color: #a77c7c;     /* Cokelat kemerahan lembut sebagai aksen */
+    --secondary-color: #f7f7f7;  /* Latar belakang terang */
+    --text-color: #333333;      /* Teks hitam pekat */
+    --white-color: #ffffff;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.1); /* Bayangan lebih halus */
+}
+
+/* Reset dan Pengaturan Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Komponen Umum --- */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 2.5rem auto;
+    padding: 3rem;
+    background-color: var(--white-color);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2.5rem; }
+h3 { font-size: 1.8rem; }
+
+p {
+    margin-bottom: 1.2rem;
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- Navigasi --- */
+.navbar {
+    background-color: var(--white-color);
+    padding: 1.2rem 5%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+    transition: transform 0.3s ease-in-out; /* Untuk transisi slide mobile */
+}
+
+.navbar .nav-links a {
+    font-weight: 600;
+    color: var(--text-color);
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+/* Tombol Hamburger (Hanya terlihat di mobile) */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    cursor: pointer;
+    z-index: 1001; 
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: var(--text-color);
+    border-radius: 3px;
+    transition: all 0.3s linear;
+}
+
+/* --- Halaman Login --- */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    background: linear-gradient(135deg, #f7f7f7, #e0e0e0);
+}
+
+.login-box {
+    background: var(--white-color);
+    padding: 3.5rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.login-box h1 {
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.login-box .input-group {
+    margin-bottom: 1.8rem;
+    text-align: left;
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.login-box input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Montserrat', sans-serif;
+    transition: border-color 0.3s ease;
+}
+
+.login-box input:focus {
+    border-color: var(--accent-color);
+    outline: none;
+}
+
+.btn {
+    background-color: var(--accent-color);
+    color: var(--white-color);
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #8c6363;
+    text-decoration: none;
+}
+
+.forgot-password {
+    display: block;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--primary-color);
+}
+
+/* --- Halaman Home (index.html) --- */
+.hero {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 0.5rem;
+    color: var(--accent-color);
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 3rem auto;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+    margin-top: 2.5rem;
+    box-shadow: var(--shadow);
+    border: 5px solid var(--white-color); 
+}
+
+/* --- Halaman Galeri --- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.gallery-item {
+    background: var(--white-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px; 
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item .caption {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.gallery-item .caption h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    margin-bottom: 0.3rem;
+}
+
+.gallery-item .caption p {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 0;
+}
+
+/* --- Halaman Tentang --- */
+.about-content {
+    display: flex;
+    gap: 4rem;
+    align-items: center;
+}
+
+.about-content .text-section {
+    flex: 2;
+}
+
+.about-content .image-section {
+    flex: 1;
+    max-width: 400px;
+}
+
+.about-content img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--primary-color);
+    color: #e0e0e0;
+    text-align: center;
+    padding: 1.8rem;
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+/* --- Responsif (Mobile View) --- */
+@media (max-width: 768px) {
+    
+    /* Navigasi Mobile */
+    .navbar {
+        padding: 1rem 5%;
+    }
+    
+    .menu-toggle {
+        display: flex;
+    }
+
+    .navbar .nav-links {
+        position: fixed;
+        right: 0;
+        top: 0;
+        height: 100vh;
+        width: 65%; /* Lebar menu sidebar */
+        background-color: var(--primary-color); 
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 6rem 2rem 2rem 2rem;
+        gap: 2rem;
+        transform: translateX(100%); /* Sembunyikan ke kanan */
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+    }
+    
+    .navbar .nav-links.nav-active {
+        transform: translateX(0); /* Tampilkan di layar */
+    }
+
+    .navbar .nav-links li a {
+        color: var(--white-color);
+        font-size: 1.1rem;
+    }
+    
+    .navbar .nav-links li a:hover,
+    .navbar .nav-links li a.active {
+        color: var(--accent-color);
+    }
+    
+    /* Animasi silang */
+    .menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 6px);
+    }
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -6px);
+    }
+    
+    /* Konten Umum Mobile */
+    .hero h1 {
+        font-size: 3rem;
+    }
+    
+    .container {
+        padding: 1.5rem;
+        margin: 1.5rem auto;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+    
+    .about-content .image-section {
+        max-width: 100%;
+    }
+
+    .login-box {
+        padding: 2rem;
+    }
+}
